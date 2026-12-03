@@ -138,7 +138,7 @@
 **     consists of edges of the sites' MST plus at most 6 edges at the
 **     candidate (by the result cited above), so at most 6 edges removed and
 **     6 added. The whole output would then be O(n^2). The companion web page
-**     would need updating to read it.
+**     (OneSteinerTreeWeb) would need updating to read it.
 **   -- MST ties: Kruskal's algorithm breaks ties between equal-length edges in
 **     the triangulation's edge order, which depends on memory addresses. For
 **     degenerate inputs with several MSTs of the same length, which one is

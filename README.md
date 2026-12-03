@@ -678,7 +678,8 @@ out.
   each candidate's tree as a change to the sites' MST: by the Brazil et al. result above, it
   consists of edges of the sites' MST plus at most 6 edges at the candidate, so
   at most 6 edges removed and 6 added. The whole output would then be O(n²).
-  The companion web page would need updating to read it.
+  The companion web page,
+  [OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb), would need updating to read it.
 
 ### Robustness of the results
 
