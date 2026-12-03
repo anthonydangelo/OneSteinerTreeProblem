@@ -13,7 +13,8 @@ improvement over the length of an MST.
 This program computes a 1-Steiner tree with an implementation of the
 Georgakopoulos–Papadimitriou algorithm (GPA), using CGAL with exact arithmetic, and
 writes the result as JSON on stdout. I wrote it during my PhD as a research tool: with
-an interactive web page that draws its results, and a companion program that draws
+an interactive web page that draws its results
+([OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb)), and a companion program that draws
 higher-order Voronoi diagrams of the same sites, it let me compute exact solutions for
 inputs I chose and study their structure, looking for properties of optimal Steiner
 points that could lead to better algorithms.
@@ -25,7 +26,8 @@ Tree Problem. *Journal of Algorithms*, 8(1), 122–130.
 
 *Six sites (P1–P6) and the arrangement this program computes inside their convex
 hull (blue), with the MST (purple) and the 1-Steiner tree through the Steiner point
-P65 (yellow); edges in both trees appear orange. Drawn by the companion web page.
+P65 (yellow); edges in both trees appear orange. Drawn by the companion web page,
+[OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb).
 Made with [GeoGebra®](https://www.geogebra.org) (© GeoGebra GmbH).*
 
 **Version 2.0** reworked the implementation after profiling (details in
@@ -77,7 +79,8 @@ constrained version of the problem:
 > Bose, D'Angelo, & Durocher. On the Restricted k-Steiner Tree Problem.
 > *Journal of Combinatorial Optimization*, 44(4), 2893–2918 (2022).
 
-The web page is currently offline.
+The web page is available as [OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb): run it on your own
+computer with the v2.0 releases of this program and OrderKVoronoiD.
 
 ### What this project contributes
 
