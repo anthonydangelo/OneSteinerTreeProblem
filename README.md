@@ -81,7 +81,7 @@ constrained version of the problem:
 > *Journal of Combinatorial Optimization*, 44(4), 2893–2918 (2022).
 
 The web page is available again as [OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb): run it on your own
-computer with the v2.0 releases of this program and OrderKVoronoiD.
+computer with the v2.0 releases of this program and [OrderKVoronoiD](https://github.com/anthonydangelo/OrderKVoronoiD).
 
 ### What this project contributes
 
