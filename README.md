@@ -478,7 +478,9 @@ it takes an exclusive lock (`flock`) on `/tmp/one-st-tree-mutex.lock` before
 computing, and concurrent runs wait for each other, without a message.
 [OrderKVoronoiD](https://github.com/anthonydangelo/OrderKVoronoiD) takes the same
 lock, so runs of the two programs also wait for each other. Use `--no-mutex` to
-run without it, for example when the calling script manages its own lock. On a
+run without it, for example when the calling script manages its own lock, as
+[OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb)'s `server.py` does: it runs one
+computation at a time and turns a second request away at once, instead of letting it wait. On a
 machine shared by several users, the first user's run creates the lock file
 readable and writable only by that user, so other users' runs cannot open it and
 need `--no-mutex`.
