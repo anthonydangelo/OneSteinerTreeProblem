@@ -15,7 +15,8 @@ Georgakopoulos–Papadimitriou algorithm (GPA), using CGAL with exact arithmetic
 writes the result as JSON on stdout. I wrote it during my PhD as a research tool: with
 an interactive web page that draws its results
 ([OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb)), and a companion program that draws
-higher-order Voronoi diagrams of the same sites, it let me compute exact solutions for
+higher-order Voronoi diagrams of the same sites
+([OrderKVoronoiD](https://github.com/anthonydangelo/OrderKVoronoiD)), it let me compute exact solutions for
 inputs I chose and study their structure, looking for properties of optimal Steiner
 points that could lead to better algorithms.
 
@@ -65,7 +66,7 @@ order-k Voronoi diagram of the same sites.
 ![The same six sites with their order-2 Voronoi diagram (green) drawn over the arrangement and the trees](docs/img/okvd-order2-candidate.png)
 
 *The sites from the picture above, with their order-2 Voronoi diagram (green) from
-OrderKVoronoiD drawn over the arrangement and the trees. Made with
+[OrderKVoronoiD](https://github.com/anthonydangelo/OrderKVoronoiD) drawn over the arrangement and the trees. Made with
 [GeoGebra®](https://www.geogebra.org) (© GeoGebra GmbH).*
 
 With these tools I ran many small experiments, looking for patterns in optimal
@@ -79,7 +80,7 @@ constrained version of the problem:
 > Bose, D'Angelo, & Durocher. On the Restricted k-Steiner Tree Problem.
 > *Journal of Combinatorial Optimization*, 44(4), 2893–2918 (2022).
 
-The web page is available as [OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb): run it on your own
+The web page is available again as [OneSteinerTreeWeb](https://github.com/anthonydangelo/OneSteinerTreeWeb): run it on your own
 computer with the v2.0 releases of this program and OrderKVoronoiD.
 
 ### What this project contributes
