@@ -1,11 +1,13 @@
 //============================================================================
 // Name        : OneSteinerTreeProblem.cpp
 // Author      : Anthony D'Angelo
+//               (2026: profiling, speed-ups, fixes and tests, with help
+//               from AI assistants; see the README's Acknowledgements)
 //               Portions adapted from CGAL examples and other sources,
 //               cited inline where used.
 // Uses        : CGAL 4.11.2 (https://www.cgal.org), C++11
 //
-// Copyright (c) 2018 Anthony D'Angelo
+// Copyright (c) 2018, 2026 Anthony D'Angelo
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
 // This program uses CGAL packages (Nef_2, Arrangement_on_surface_2,
